@@ -1,0 +1,58 @@
+:root {
+  --font-serif: 'Playfair Display', Georgia, serif;
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+
+  /* Paleta Editorial Inspirada en Textiles de San Antonino */
+  --color-bg: #FCFAF6;           /* Blanco Manta Fina */
+  --color-text-main: #1C1A19;    /* Carbón */
+  --color-text-muted: #5A5450;
+  --color-accent: #E03B7A;       /* Rosa Mexicano (Hilos de Seda) */
+  --color-gold: #D4AF37;         /* Oro de la Joyería del Jarabe del Valle */
+  --color-border: #EAE3D8;
+
+  --transition-smooth: all 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-bg);
+  color: var(--color-text-main);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, .font-editorial {
+  font-family: var(--font-serif);
+}
+
+.btn-editorial {
+  background-color: var(--color-text-main);
+  color: var(--color-bg);
+  border: 1px solid var(--color-text-main);
+  border-radius: 0;
+  padding: 12px 28px;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  transition: var(--transition-smooth);
+}
+.btn-editorial:hover {
+  background-color: var(--color-accent);
+  border-color: var(--color-accent);
+  color: #ffffff;
+}
+
+.btn-editorial-outline {
+  background-color: transparent;
+  color: var(--color-text-main);
+  border: 1px solid var(--color-border);
+  border-radius: 0;
+  padding: 12px 28px;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  transition: var(--transition-smooth);
+}
+.btn-editorial-outline:hover {
+  border-color: var(--color-text-main);
+  background-color: rgba(28, 26, 24, 0.02);
+}

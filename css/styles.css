@@ -1,0 +1,211 @@
+@import url('variables.css');
+
+/* Navegación */
+.navbar-editorial {
+  background-color: rgba(252, 250, 246, 0.96);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.navbar-brand-editorial {
+  font-family: var(--font-serif);
+  font-size: 1.3rem;
+  letter-spacing: 0.05em;
+  color: var(--color-text-main) !important;
+}
+
+.nav-link-editorial {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--color-text-main) !important;
+  opacity: 0.75;
+}
+
+.nav-link-editorial:hover {
+  opacity: 1;
+  color: var(--color-accent) !important;
+}
+
+/* Tarjetas e Imágenes */
+.image-container {
+  background-color: #F8F4EE;
+  padding: 2rem;
+  border: 1px solid var(--color-border);
+}
+
+.img-editorial {
+  width: 100%;
+  height: auto;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.06);
+}
+
+/* Animación de Entrada */
+.reveal-on-scroll {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.reveal-on-scroll.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Mapa */
+.map-box {
+  position: relative;
+  padding-bottom: 45%;
+  height: 0;
+  overflow: hidden;
+  border: 1px solid var(--color-border);
+}
+
+.map-box iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.btn-lang {
+  color: var(--color-text-main) !important;
+  font-size: 0.75rem !important;
+  letter-spacing: 0.05em;
+  transition: var(--transition-smooth);
+}
+
+.btn-lang:hover {
+  opacity: 1 !important;
+  color: var(--color-accent) !important;
+}
+
+/* ==================== WIDGET WHATSAPP EDITORIAL ==================== */
+.whatsapp-widget-container {
+  position: fixed;
+  bottom: 25px;
+  right: 25px;
+  z-index: 1050;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+.whatsapp-btn {
+  background-color: #25d366; 
+  color: #ffffff;
+  border: none;
+  height: 56px;
+  padding: 0 20px;
+  border-radius: 28px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  font-weight: 600;
+  box-shadow: 0 6px 20px rgba(37, 211, 102, 0.25);
+}
+
+.whatsapp-btn i {
+  font-size: 1.5rem;
+}
+
+.whatsapp-btn .btn-text {
+  max-width: 0;
+  overflow: hidden;
+  white-space: nowrap;
+  transition: max-width 0.4s ease-in-out, opacity 0.3s ease;
+  opacity: 0;
+}
+
+.whatsapp-btn:hover {
+  background-color: #20ba5a;
+  transform: translateY(-3px);
+  padding: 0 24px;
+}
+
+.whatsapp-widget-container:hover .whatsapp-btn .btn-text {
+  max-width: 110px;
+  opacity: 1;
+}
+
+.wa-popup {
+  width: 320px;
+  background-color: #f4f5f6;
+  border-radius: 12px;
+  overflow: hidden;
+  margin-bottom: 15px;
+  transform: scale(0.95) translateY(15px);
+  opacity: 0;
+  visibility: hidden;
+  transition: all 0.3s cubic-bezier(0.165, 0.84, 0.44, 1);
+  box-shadow: 0 12px 35px rgba(0,0,0,0.12) !important;
+}
+
+.wa-popup.show {
+  transform: scale(1) translateY(0);
+  opacity: 1;
+  visibility: visible;
+}
+
+.wa-popup-header {
+  background-color: #111517; 
+  color: #ffffff;
+  padding: 14px 16px;
+}
+
+.wa-avatar {
+  width: 36px;
+  height: 36px;
+  background-color: rgba(255, 255, 255, 0.12);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.wa-status {
+  font-size: 0.7rem;
+  opacity: 0.8;
+  display: block;
+}
+
+.wa-popup-body {
+  padding: 20px;
+  background-image: url('https://user-images.githubusercontent.com/15075759/28719144-86dc0f70-73b1-11e7-911d-60d70fcded21.png');
+  background-size: contain;
+}
+
+.wa-bubble {
+  background-color: #ffffff;
+  border-radius: 0 12px 12px 12px;
+  padding: 12px 14px;
+  font-size: 0.85rem;
+  line-height: 1.4;
+  max-width: 95%;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+  color: #111517;
+}
+
+.btn-wa {
+  background-color: #25d366;
+  color: #ffffff;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  transition: background-color 0.2s;
+}
+
+.btn-wa:hover {
+  background-color: #20ba5a;
+  color: #ffffff;
+}
+
+@media (max-width: 768px) {
+  .whatsapp-widget-container { bottom: 20px; right: 20px; }
+  .whatsapp-btn { width: 56px; height: 56px; padding: 0; justify-content: center; border-radius: 50%; }
+  .whatsapp-btn .btn-text { display: none !important; }
+  .wa-popup { width: 285px; }
+}

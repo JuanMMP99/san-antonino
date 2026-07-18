@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Flor de Loto | Bordados de San Antonino</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <header></header>
+
+    <main style="padding-top: 120px">
+      <section class="container py-5">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-6 reveal-on-scroll">
+            <span id="idx-hero-tag" class="text-uppercase tracking-widest small text-muted d-block mb-2" style="color: var(--color-accent) !important; font-weight: 600"></span>
+            <h1 id="idx-hero-title" class="display-3 mb-4 font-editorial"></h1>
+            <p id="idx-hero-desc" class="lead text-secondary mb-4 lh-lg"></p>
+            <div class="d-flex gap-3">
+              <a href="alebrijes.html" id="idx-btn-explore" class="btn btn-editorial"></a>
+              <a href="visitanos.html" id="idx-btn-plan" class="btn btn-editorial-outline"></a>
+            </div>
+          </div>
+          <div class="col-lg-6 text-center reveal-on-scroll">
+            <div class="image-container">
+              <img src="assets/img/hero-textil.jpg" alt="Bordado de San Antonino" class="img-editorial" />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="py-5" style="background-color: #F4EDE4">
+        <div class="container text-center py-4 reveal-on-scroll">
+          <span id="idx-proc-tag" class="text-uppercase small text-muted tracking-wider"></span>
+          <h2 id="idx-proc-title" class="font-editorial display-6 my-3"></h2>
+          <p id="idx-proc-desc" class="text-secondary mx-auto lh-lg" style="max-width: 700px"></p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="bg-white border-top mt-5"></footer>
+    <script src="js/constants.js"></script>
+    <script src="js/ui-core.js"></script>
+    <script>
+      document.addEventListener("langChanged", (e) => {
+        const data = CONFIG[e.detail].index;
+        document.getElementById("idx-hero-tag").textContent = data.heroTag;
+        document.getElementById("idx-hero-title").textContent = data.heroTitle;
+        document.getElementById("idx-hero-desc").textContent = data.heroDesc;
+        document.getElementById("idx-btn-explore").textContent = data.btnExplore;
+        document.getElementById("idx-btn-plan").textContent = data.btnPlan;
+        document.getElementById("idx-proc-tag").textContent = data.procTag;
+        document.getElementById("idx-proc-title").textContent = data.procTitle;
+        document.getElementById("idx-proc-desc").textContent = data.procDesc;
+      });
+    </script>
+  </body>
+</html>
